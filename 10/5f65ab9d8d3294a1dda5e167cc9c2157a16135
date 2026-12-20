@@ -1,0 +1,31 @@
+bloodhound.cabal
+  s_a34aba326830f4::t_5ce1935d8e1897 53-54,288
+changelog.md
+  s_a34aba326830f4::t_885e3ca612469b 1-5
+src/Database/Bloodhound/Client/Cluster.hs
+  s_a34aba326830f4::t_4611ce2a1f0171 182,186-190
+src/Database/Bloodhound/Internal/Versions/Common/Types/Query/Match.hs
+  s_a34aba326830f4::t_fb4e03eadfb665 11-13,334-346,348-383,425,434,444
+src/Database/Bloodhound/OpenSearch3/Index.hs
+  s_a34aba326830f4::t_5d023bf6da624a 1-178
+src/Database/Bloodhound/OpenSearch3/Search.hs
+  s_a34aba326830f4::t_cf06e72bcb8b4e 1-189
+tests/Test/OpenSearch3TypedSpec.hs
+  s_a34aba326830f4::t_f2a5e83d68853b 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "105f65ab9d8d3294a1dda5e167cc9c2157a16135",
+  "prompts": {},
+  "sessions": {
+    "s_a34aba326830f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2939d-24a9-73b0-be69-b5b24134ee5c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "vcombey <vincent.combey@gmail.com>"
+    }
+  }
+}
